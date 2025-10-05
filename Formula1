@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fórmula 1 – GP Singapur 2025</title>
+    <style>
+        body {
+            background: #f0f4f8;
+            font-family: Arial, sans-serif;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            margin-top: 40px;
+            color: #c90000;
+            text-align: center;
+        }
+        .caja {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+        .podio {
+            background: #f2f2f2;
+            border-radius: 10px;
+            padding: 18px;
+            margin: 25px 0 15px 0;
+        }
+        .escuderias {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+        .escuderia {
+            background: #e9ecef;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            width: 250px;
+            min-height: 180px;
+            padding: 18px;
+            box-sizing: border-box;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.07);
+        }
+        .escuderia h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+        .color {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            margin-right: 7px;
+            border: 1px solid #ccc;
+        }
+        .imagen-auto {
+            width: 100%;
+            max-width: 220px;
+            border-radius: 8px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="caja">
+        <h1>Fórmula 1<br>Gran Premio de Singapur 2025</h1>
+        <div class="podio">
+            <h2>Ganadores Última Carrera</h2>
+            <ul style="list-style: none; padding:0;">
+                <li><strong>1°</strong> George Russell (Mercedes)</li>
+                <li><strong>2°</strong> Max Verstappen (Red Bull)</li>
+                <li><strong>3°</strong> Lando Norris (McLaren)</li>
+                <li>Franco Colapinto (Alpine) terminó 16°</li>
+            </ul>
+        </div>
+        <p>Oscar Piastri (McLaren) sigue líder en el campeonato. McLaren es campeón de constructores por segunda vez consecutiva.</p>
+        <hr>
+        <h2>Escuderías Destacadas 2025</h2>
+        <div class="escuderias">
+            <div class="escuderia">
+                <span class="color" style="background:#1a1a1a"></span>
+                <h3>Mercedes</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Mercedes_W13_front.jpg" alt="Auto Mercedes F1" class="imagen-auto">
+                <p><strong>Pilotos:</strong> George Russell, Lewis Hamilton</p>
+                <p><i>Color:</i> Negro y plateado</p>
+                <p>Actual ganador: Russell en Singapur. Equipo con más campeonatos en la última década.</p>
+            </div>
+            <div class="escuderia">
+                <span class="color" style="background:#3671c6"></span>
+                <h3>Red Bull</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Red_Bull_RB19_on_track.jpg" alt="Auto Red Bull F1" class="imagen-auto">
+                <p><strong>Pilotos:</strong> Max Verstappen, Sergio Pérez</p>
+                <p><i>Color:</i> Azul y rojo</p>
+                <p>Verstappen fue 2° en Singapur, campeón mundial en 2023 y 2024.</p>
+            </div>
+            <div class="escuderia">
+                <span class="color" style="background:#ff8000"></span>
+                <h3>McLaren</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/McLaren_MCL60_front.jpg" alt="Auto McLaren F1" class="imagen-auto">
+                <p><strong>Pilotos:</strong> Lando Norris, Oscar Piastri</p>
+                <p><i>Color:</i> Naranja y azul</p>
+                <p>Campeón de constructores 2024 y 2025. Norris terminó 3° y Piastri es líder del torneo.</p>
+            </div>
+            <div class="escuderia">
+                <span class="color" style="background:#0084ff"></span>
+                <h3>Alpine</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Alpine_A523_front.jpg" alt="Auto Alpine F1" class="imagen-auto">
+                <p><strong>Pilotos:</strong> Franco Colapinto, Esteban Ocon</p>
+                <p><i>Color:</i> Azul</p>
+                <p>Colapinto terminó 16° en Singapur. Gran revelación argentina del año.</p>
+            </div>
+            <div class="escuderia">
+                <span class="color" style="background:#dc0000"></span>
+                <h3>Ferrari</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Ferrari_SF-23_front.jpg" alt="Auto Ferrari F1" class="imagen-auto">
+                <p><strong>Pilotos:</strong> Charles Leclerc, Lewis Hammilton </p>
+                <p><i>Color:</i> Rojo</p>
+                <p>Ferrari compite por el tercer puesto en el campeonato de 2025.</p>
+            </div>
+        </div>
+        <hr>
+        <p style="font-size:0.95em;"><em>Actualizado: 5 de octubre de 2025 – GP Singapur</em></p>
+    </div>
+</body>
+</html>
+
